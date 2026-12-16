@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"><channel>
+  <title>Quick Patriot</title>
+  <link>https://quickpatriot.com/</link>
+  <description>CGS fulfillment for American-made brands: pick, pack, ship, subscriptions and returns without the runaround.</description>
+  <item>
+    <title>Fulfillment Basics: What Growing Brands Get Wrong</title>
+    <link>https://quickpatriot.com/journal/fulfillment-handbook/</link>
+    <guid>https://quickpatriot.com/journal/fulfillment-handbook/</guid>
+    <description>Cutoffs, case packs, lot tracking and the three numbers to watch before you outgrow a garage.</description>
+  </item>
+  <item>
+    <title>Subscription Fulfillment: Avoiding the Cancellation Spiral</title>
+    <link>https://quickpatriot.com/journal/subscription-fulfillment/</link>
+    <guid>https://quickpatriot.com/journal/subscription-fulfillment/</guid>
+    <description>Renewal timing, failed payments, kit assembly and the small operational details that decide retention.</description>
+  </item>
+  <item>
+    <title>Returns and Damages: Build the Paper Trail First</title>
+    <link>https://quickpatriot.com/journal/returns-and-damages/</link>
+    <guid>https://quickpatriot.com/journal/returns-and-damages/</guid>
+    <description>RMA codes, inspection photos and disposition rules that keep returns from eating your margin.</description>
+  </item>
+</channel></rss>
